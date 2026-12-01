@@ -351,4 +351,5 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0176-second-highest-salary) |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 <!---LeetCode Topics End-->
