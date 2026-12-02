@@ -351,6 +351,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0176-second-highest-salary) |
+| [0577-employee-bonus](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0577-employee-bonus) |
 | [1068-product-sales-analysis-i](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1068-product-sales-analysis-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
