@@ -117,6 +117,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rutikjagtap/leetcode-dsa/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/rutikjagtap/leetcode-dsa/tree/main/2409-count-days-spent-together/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
 |  |
 | ------- |
@@ -162,6 +163,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -212,6 +214,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/rutikjagtap/leetcode-dsa/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rutikjagtap/leetcode-dsa/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
 |  |
 | ------- |
