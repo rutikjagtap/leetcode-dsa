@@ -142,6 +142,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0374-guess-number-higher-or-lower](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0374-guess-number-higher-or-lower) |
 | [0410-split-array-largest-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0704-binary-search](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -366,4 +367,8 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [1280-students-and-examinations](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
