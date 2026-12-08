@@ -122,6 +122,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0002-add-two-numbers/) | Medium |
+| [0009-palindrome-number](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0050-powx-n/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [2409-count-days-spent-together](https://github.com/rutikjagtap/leetcode-dsa/tree/main/2409-count-days-spent-together/) | Easy |
