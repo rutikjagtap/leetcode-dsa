@@ -158,6 +158,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0155-min-stack) |
 | [0678-valid-parenthesis-string](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0856-score-of-parentheses/) | Medium |
@@ -274,12 +275,14 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
+| [0145-binary-tree-postorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0226-invert-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0226-invert-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
@@ -294,6 +297,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
+| [0145-binary-tree-postorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0226-invert-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 ## Breadth-First Search
