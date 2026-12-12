@@ -56,6 +56,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [3693-climbing-stairs-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3866-first-unique-even-element](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3866-first-unique-even-element/) | Easy |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
@@ -132,6 +133,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3536-maximum-product-of-two-digits](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Recursion
 |  |
@@ -207,6 +209,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [2333-minimum-sum-of-squared-difference](https://github.com/rutikjagtap/leetcode-dsa/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Queue
 |  |
 | ------- |
@@ -239,6 +242,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [3536-maximum-product-of-two-digits](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
