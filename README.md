@@ -295,6 +295,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0145-binary-tree-postorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0226-invert-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0684-redundant-connection/) | Medium |
@@ -320,6 +321,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
 | [0200-number-of-islands](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0226-invert-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0684-redundant-connection/) | Medium |
@@ -348,6 +350,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0684-redundant-connection/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0797-all-paths-from-source-to-target/) | Medium |
@@ -401,6 +404,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0802-find-eventual-safe-states) |
 ## Kosaraju's Algorithm
 |  |
