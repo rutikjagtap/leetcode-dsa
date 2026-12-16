@@ -109,6 +109,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0242-valid-anagram](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0242-valid-anagram/) | Easy |
@@ -140,6 +141,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0002-add-two-numbers/) | Medium |
+| [0010-regular-expression-matching](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0010-regular-expression-matching) |
 | [0050-powx-n](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0050-powx-n/) | Medium |
 ## Binary Search
 |  |
@@ -179,6 +181,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0055-jump-game](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0055-jump-game) |
 | [0131-palindrome-partitioning](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0131-palindrome-partitioning/) | Medium |
