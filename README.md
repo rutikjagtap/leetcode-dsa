@@ -251,6 +251,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0743-network-delay-time](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0743-network-delay-time) |
 | [1882-process-tasks-using-servers](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rutikjagtap/leetcode-dsa/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
@@ -302,6 +303,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0226-invert-binary-tree](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0226-invert-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0684-redundant-connection/) | Medium |
+| [0743-network-delay-time](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0802-find-eventual-safe-states) |
 | [1202-smallest-string-with-swaps](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1202-smallest-string-with-swaps) |
@@ -328,6 +330,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0226-invert-binary-tree](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0226-invert-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0684-redundant-connection/) | Medium |
+| [0743-network-delay-time](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0994-rotting-oranges) |
@@ -356,6 +359,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0210-course-schedule-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0684-redundant-connection/) | Medium |
+| [0743-network-delay-time](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0802-find-eventual-safe-states) |
 | [1791-find-center-of-star-graph](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1791-find-center-of-star-graph/) | Easy |
@@ -417,4 +421,12 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0802-find-eventual-safe-states) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
