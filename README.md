@@ -26,6 +26,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0643-maximum-average-subarray-i](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0704-binary-search/) | Easy |
 | [0724-find-pivot-index](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0724-find-pivot-index) |
+| [0752-open-the-lock](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0752-open-the-lock) |
 | [0867-transpose-matrix](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -70,6 +71,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0347-top-k-frequent-elements](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0525-contiguous-array](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0752-open-the-lock](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0752-open-the-lock) |
 | [0930-binary-subarrays-with-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1202-smallest-string-with-swaps) |
@@ -115,6 +117,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0242-valid-anagram](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0344-reverse-string/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0752-open-the-lock](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0752-open-the-lock) |
 | [0856-score-of-parentheses](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1202-smallest-string-with-swaps) |
@@ -331,6 +334,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0547-number-of-provinces](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0743-network-delay-time) |
+| [0752-open-the-lock](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0752-open-the-lock) |
 | [0797-all-paths-from-source-to-target](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0994-rotting-oranges) |
@@ -429,4 +433,8 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0743-network-delay-time) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
