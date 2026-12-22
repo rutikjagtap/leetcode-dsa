@@ -12,6 +12,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0055-jump-game](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
+| [0084-largest-rectangle-in-histogram](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0200-number-of-islands](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0209-minimum-size-subarray-sum/) | Medium |
@@ -167,6 +168,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0084-largest-rectangle-in-histogram](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0155-min-stack) |
@@ -180,6 +182,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Dynamic Programming
 |  |
@@ -437,4 +440,8 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0752-open-the-lock](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0752-open-the-lock) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
