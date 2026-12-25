@@ -136,6 +136,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0002-add-two-numbers](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0050-powx-n/) | Medium |
+| [0070-climbing-stairs](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0070-climbing-stairs) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [2409-count-days-spent-together](https://github.com/rutikjagtap/leetcode-dsa/tree/main/2409-count-days-spent-together/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -195,6 +196,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0032-longest-valid-parentheses](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0053-maximum-subarray](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -451,4 +453,8 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0084-largest-rectangle-in-histogram) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
