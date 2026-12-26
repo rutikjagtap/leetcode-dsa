@@ -108,6 +108,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0005-longest-palindromic-substring) |
 | [0018-4sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0018-4sum/) | Medium |
 | [0283-move-zeroes](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0344-reverse-string/) | Easy |
@@ -115,6 +116,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0131-palindrome-partitioning/) | Medium |
@@ -192,6 +194,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0053-maximum-subarray](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0053-maximum-subarray) |
@@ -457,4 +460,8 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0070-climbing-stairs) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
