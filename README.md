@@ -11,6 +11,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0041-first-missing-positive](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0041-first-missing-positive/) | Hard |
 | [0053-maximum-subarray](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0084-largest-rectangle-in-histogram) |
@@ -199,6 +200,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0032-longest-valid-parentheses](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0053-maximum-subarray](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0131-palindrome-partitioning/) | Medium |
@@ -386,6 +388,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0200-number-of-islands](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0566-reshape-the-matrix) |
