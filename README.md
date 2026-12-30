@@ -36,6 +36,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0875-koko-eating-bananas](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [0992-subarrays-with-k-different-integers](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1202-smallest-string-with-swaps) |
@@ -80,6 +81,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0752-open-the-lock](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0752-open-the-lock) |
 | [0930-binary-subarrays-with-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [0992-subarrays-with-k-different-integers](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0992-subarrays-with-k-different-integers) |
 | [1202-smallest-string-with-swaps](https://github.com/rutikjagtap/leetcode-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [2747-count-zero-request-servers](https://github.com/rutikjagtap/leetcode-dsa/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
@@ -103,6 +105,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0209-minimum-size-subarray-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [0992-subarrays-with-k-different-integers](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0992-subarrays-with-k-different-integers) |
 | [2747-count-zero-request-servers](https://github.com/rutikjagtap/leetcode-dsa/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -301,6 +304,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/rutikjagtap/leetcode-dsa/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0992-subarrays-with-k-different-integers](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0992-subarrays-with-k-different-integers) |
 | [1267-count-servers-that-communicate](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [3866-first-unique-even-element](https://github.com/rutikjagtap/leetcode-dsa/tree/main/3866-first-unique-even-element/) | Easy |
 ## Quickselect
