@@ -338,6 +338,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [1254-number-of-closed-islands](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [3310-remove-methods-from-project](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3310-remove-methods-from-project) |
 ## Binary Tree
 |  |
 | ------- |
@@ -367,6 +368,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [1254-number-of-closed-islands](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [3310-remove-methods-from-project](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3310-remove-methods-from-project) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -393,6 +395,7 @@ My placement-focused LeetCode DSA solutions, organized by problem-solving patter
 | [0802-find-eventual-safe-states](https://github.com/rutikjagtap/leetcode-dsa/tree/master/0802-find-eventual-safe-states) |
 | [1791-find-center-of-star-graph](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/rutikjagtap/leetcode-dsa/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [3310-remove-methods-from-project](https://github.com/rutikjagtap/leetcode-dsa/tree/master/3310-remove-methods-from-project) |
 ## Matrix
 |  |
 | ------- |
